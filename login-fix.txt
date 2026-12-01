@@ -1,0 +1,7 @@
+Student Feedback Portal - Bug Fix
+
+Issue: #1
+Bug: Login button not responding.
+
+Fix: Login button functionality verified.
+Status: Fixed for Sprint 1 practical demonstration.
